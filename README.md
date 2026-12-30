@@ -39,6 +39,8 @@ For a detailed, step-by-step breakdown including **North Indian chart examples**
 - **[Horazy AI Chart Generator](https://horazy.com):** Generate an accurate Vedic birth chart using Swiss Ephemeris data (99.9% precision).
 - **Astronomical Data:** Learn how the precession of the equinoxes creates the 24-degree difference between Vedic and Western systems.
 - **Remedial Measures (Upayas):** Explore traditional methods (mantras, gemstones) to harmonize challenging planetary placements.
+- **[Kalimath Vedic vs Western Birth Chart Converter](https://kalimathastrology.com/vedic-vs-western-birth-chart/):** Compare Western tropical and Lahiri sidereal Vedic birth charts. Free, with no login required.
+- **[Kalimath Mahadasha Calculator](https://kalimathastrology.com/mahadasha-calculator/):** Calculate Vimshottari Mahadasha and Antardasha periods using the Lahiri sidereal system. Free, with no login required.
 
 ## 🤝 Contributing
 Contributions to this knowledge base are welcome! If you have insights on specific Yogas or planetary combinations, feel free to open an issue or submit a pull request.
